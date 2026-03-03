@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build outputs
+backend-dist/
+backend/build/
+backend/dist/
+frontend/dist-electron/
+frontend/dist/
+
+# Database
+*.db
+
+# Environment files
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+*.egg-info/
+*.egg
+venv/
+.venv/
+
+# Logs
+*.log
+npm-debug.log*
